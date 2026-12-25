@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jijo Jithesh — Supply Chain & Network Planning, S&OP / SIOP, Production Planning, Supplier Development and Project Management.">
+  <title>Jijo Jithesh | Supply Chain & Network Planning</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ivory: #f7f5ee;
+      --paper: #fffefa;
+      --green: #173d32;
+      --green-2: #285746;
+      --gold: #b38b45;
+      --ink: #202923;
+      --muted: #68736c;
+      --line: #e5e1d5;
+      --soft: #edf1eb;
+      --shadow: 0 18px 50px rgba(23, 61, 50, .08);
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "Inter", Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body { margin: 0; background: var(--ivory); color: var(--ink); font-family: var(--sans); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 44px)); margin: 0 auto; }
+    .nav-shell { position: sticky; top: 0; z-index: 20; background: rgba(247,245,238,.92); backdrop-filter: blur(14px); border-bottom: 1px solid rgba(229,225,213,.8); }
+    nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { color: var(--green); font-weight: 700; letter-spacing: .02em; font-size: .96rem; white-space: nowrap; }
+    .brand span { color: var(--gold); }
+    .nav-links { display: flex; align-items: center; gap: 25px; font-size: .78rem; font-weight: 600; color: #526057; }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-cta { border: 1px solid var(--green); border-radius: 99px; padding: 9px 16px; color: var(--green); }
+    .nav-cta:hover { background: var(--green); color: white !important; }
+    .hero { padding: 82px 0 66px; }
+    .hero-grid { display: grid; grid-template-columns: 1.35fr .65fr; gap: 70px; align-items: center; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--green-2); text-transform: uppercase; letter-spacing: .16em; font-size: .69rem; font-weight: 700; }
+    .eyebrow:before { content: ""; width: 28px; height: 1px; background: var(--gold); }
+    h1, h2, h3 { font-family: var(--serif); color: var(--green); font-weight: 600; }
+    h1 { font-size: clamp(3rem, 6vw, 5.3rem); line-height: 1.04; letter-spacing: -.045em; margin: 20px 0 18px; }
+    h1 span { color: var(--gold); font-style: italic; }
+    .hero-title { color: var(--green-2); font-size: 1.05rem; font-weight: 600; max-width: 650px; }
+    .hero-copy { max-width: 650px; color: var(--muted); font-size: .98rem; margin: 18px 0 28px; }
+    .actions { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 13px 21px; border-radius: 99px; background: var(--green); color: white; font-size: .82rem; font-weight: 700; box-shadow: 0 8px 18px rgba(23,61,50,.14); transition: transform .2s, background .2s; }
+    .button:hover { background: var(--green-2); transform: translateY(-2px); }
+    .text-link { font-size: .82rem; color: var(--green); font-weight: 700; border-bottom: 1px solid var(--gold); padding-bottom: 3px; }
+    .photo-wrap { position: relative; max-width: 330px; justify-self: end; width: 100%; }
+    .photo-box { aspect-ratio: 4 / 5; border: 1px solid #d8d2c3; border-radius: 170px 170px 18px 18px; background: linear-gradient(145deg, #e9e7dc, #dce5dc); display: grid; place-items: center; overflow: hidden; position: relative; box-shadow: var(--shadow); }
+    .photo-box:before, .photo-box:after { content: ""; position: absolute; border: 1px solid rgba(179,139,69,.55); border-radius: 50%; width: 230px; height: 230px; }
+    .photo-box:after { width: 285px; height: 285px; }
+    .photo-placeholder { z-index: 1; text-align: center; color: var(--green); padding: 20px; }
+    .photo-placeholder strong { display: block; font-family: var(--serif); font-size: 1.45rem; font-weight: 600; }
+    .photo-placeholder small { display: block; margin-top: 7px; color: #6b776f; font-size: .72rem; }
+    .photo-note { position: absolute; bottom: 20px; right: -18px; background: var(--paper); color: var(--green); border: 1px solid var(--line); padding: 12px 16px; border-radius: 12px; box-shadow: var(--shadow); font-size: .73rem; font-weight: 700; }
+    .metrics { background: var(--green); color: white; padding: 26px 0; }
+    .metric-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .metric { padding: 4px 24px; border-right: 1px solid rgba(255,255,255,.18); }
+    .metric:last-child { border: 0; }
+    .metric strong { display: block; font-family: var(--serif); font-size: 2.15rem; line-height: 1.1; color: #e4c68c; font-weight: 600; }
+    .metric span { display: block; margin-top: 7px; color: rgba(255,255,255,.78); font-size: .75rem; letter-spacing: .04em; }
+    section { padding: 82px 0; }
+    .section-head { max-width: 650px; margin-bottom: 34px; }
+    .section-head h2 { font-size: clamp(2.1rem, 4vw, 3rem); line-height: 1.12; margin: 13px 0 12px; letter-spacing: -.025em; }
+    .section-head p { color: var(--muted); margin: 0; font-size: .93rem; }
+    .about-grid { display: grid; grid-template-columns: .72fr 1.28fr; gap: 70px; align-items: start; }
+    .about-aside { border-left: 2px solid var(--gold); padding: 4px 0 4px 22px; color: var(--green); font-family: var(--serif); font-size: 1.35rem; line-height: 1.45; }
+    .about-copy p { margin: 0 0 15px; color: #5d6961; font-size: .92rem; }
+    .credential-row { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 23px; }
+    .credential { background: var(--paper); border: 1px solid var(--line); border-radius: 99px; padding: 8px 13px; color: var(--green); font-size: .72rem; font-weight: 600; }
+    .skills-section { background: #f0efe7; }
+    .skill-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .skill-card { background: var(--paper); border: 1px solid var(--line); border-radius: 15px; padding: 23px; min-height: 190px; }
+    .skill-icon { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 10px; background: var(--soft); color: var(--green); font-size: 1rem; margin-bottom: 15px; }
+    .skill-card h3 { font-size: 1.18rem; margin: 0 0 8px; }
+    .skill-card p { color: var(--muted); font-size: .79rem; margin: 0; }
+    .tools { margin-top: 28px; }
+    .tools-label { text-transform: uppercase; letter-spacing: .14em; font-size: .67rem; color: var(--green-2); font-weight: 700; margin-bottom: 12px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { border: 1px solid #d7d9ce; color: #45564b; background: rgba(255,255,255,.5); border-radius: 7px; padding: 7px 11px; font-size: .72rem; font-weight: 600; }
+    .timeline { position: relative; margin-top: 12px; }
+    .timeline:before { content: ""; position: absolute; top: 9px; bottom: 8px; left: 164px; width: 1px; background: #d8d3c5; }
+    .job { display: grid; grid-template-columns: 140px 1fr; gap: 50px; position: relative; padding: 0 0 31px; }
+    .job:before { content: ""; position: absolute; left: 159px; top: 7px; width: 11px; height: 11px; border-radius: 50%; background: var(--gold); border: 3px solid var(--ivory); box-shadow: 0 0 0 1px var(--gold); }
+    .job-date { color: var(--gold); font-size: .73rem; font-weight: 700; padding-top: 3px; }
+    .job-content h3 { margin: 0 0 4px; font-size: 1.27rem; }
+    .job-company { color: var(--green-2); font-size: .78rem; font-weight: 700; margin-bottom: 10px; }
+    .job-content ul { margin: 0; padding-left: 17px; color: var(--muted); font-size: .81rem; }
+    .job-content li { padding: 2px 0 4px; }
+    .work-section { background: var(--green); color: white; }
+    .work-section .eyebrow { color: #e5c98f; }
+    .work-section .section-head h2 { color: white; }
+    .work-section .section-head p { color: rgba(255,255,255,.68); }
+    .work-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
+    .work-card { background: #214b3e; border: 1px solid rgba(255,255,255,.12); border-radius: 15px; padding: 24px; min-height: 245px; }
+    .work-index { color: #d8b878; font-family: var(--serif); font-size: 2rem; }
+    .work-card h3 { color: white; font-size: 1.2rem; margin: 12px 0 9px; }
+    .work-card p { color: rgba(255,255,255,.72); font-size: .8rem; margin: 0; }
+    .work-tag { display: inline-block; margin-top: 19px; color: #e7cf9f; font-size: .65rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+    .contact { padding: 76px 0 50px; }
+    .contact-card { background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 42px; display: flex; align-items: center; justify-content: space-between; gap: 30px; box-shadow: var(--shadow); }
+    .contact-card h2 { margin: 0 0 8px; font-size: 2.2rem; }
+    .contact-card p { color: var(--muted); margin: 0; font-size: .86rem; }
+    .contact-links { display: flex; flex-direction: column; align-items: flex-start; gap: 9px; font-size: .82rem; color: var(--green); font-weight: 600; }
+    footer { padding: 22px 0 28px; color: #7b847c; font-size: .7rem; border-top: 1px solid var(--line); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+    @media (max-width: 800px) {
+      .hero-grid { grid-template-columns: 1fr .7fr; gap: 28px; }
+      .nav-links { gap: 13px; }
+      .nav-links a:not(.nav-cta) { display: none; }
+      .about-grid { gap: 32px; }
+      .skill-grid, .work-grid { grid-template-columns: repeat(2, 1fr); }
+      .work-card:last-child { grid-column: span 2; min-height: auto; }
+    }
+    @media (max-width: 580px) {
+      .wrap { width: min(100% - 32px, 1120px); }
+      nav { min-height: 65px; }
+      .hero { padding: 54px 0 45px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .photo-wrap { justify-self: center; max-width: 245px; }
+      .photo-note { right: -10px; }
+      h1 { font-size: 3.25rem; }
+      .metric-grid { gap: 6px; }
+      .metric { padding: 3px 8px; }
+      .metric strong { font-size: 1.65rem; }
+      .metric span { font-size: .64rem; }
+      section { padding: 62px 0; }
+      .about-grid { grid-template-columns: 1fr; gap: 22px; }
+      .about-aside { font-size: 1.18rem; }
+      .skill-grid, .work-grid { grid-template-columns: 1fr; }
+      .work-card:last-child { grid-column: auto; }
+      .timeline:before { left: 8px; }
+      .job { grid-template-columns: 1fr; gap: 5px; padding: 0 0 27px 30px; }
+      .job:before { left: 2px; }
+      .job-date { font-size: .69rem; }
+      .contact-card { padding: 28px 22px; flex-direction: column; align-items: flex-start; }
+      .contact-card h2 { font-size: 1.9rem; }
+      footer .wrap { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <div class="nav-shell">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">JJ<span>.</span></a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#capabilities">Capabilities</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Selected work</a>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </div>
+
+  <main>
+    <header class="hero wrap" id="home">
+      <div class="hero-grid">
+        <div>
+          <div class="eyebrow">Supply chain · Planning · Transformation</div>
+          <h1>Jijo <span>Jithesh</span></h1>
+          <div class="hero-title">Supply Chain &amp; Network Planning | S&amp;OP / SIOP | Production Planning, Supplier Development &amp; Project Management</div>
+          <p class="hero-copy">Supply chain planning and transformation professional with 9 years of experience across end-to-end planning, production scheduling, inventory optimisation, supplier development and cross-functional project delivery. Based in Bengaluru, India and open to relocation.</p>
+          <div class="actions">
+            <a class="button" href="mailto:jijojnair@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://www.linkedin.com/in/jijo-jithesh-54a283127/" target="_blank" rel="noopener">View LinkedIn</a>
+          </div>
+        </div>
+        <div class="photo-wrap">
+          <div class="photo-box" role="img" aria-label="Photo placeholder">
+            <div class="photo-placeholder"><strong>[Add your photo]</strong><small>Professional portrait</small></div>
+          </div>
+          <div class="photo-note">Bengaluru, India · Open to relocation</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="metrics" aria-label="Career highlights">
+      <div class="wrap metric-grid">
+        <div class="metric"><strong>9 years</strong><span>Supply chain experience</span></div>
+        <div class="metric"><strong>6</strong><span>Organisations across career</span></div>
+        <div class="metric"><strong>2</strong><span>Academic qualifications</span></div>
+      </div>
+    </div>
+
+    <section id="about">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">A little about me</div>
+          <h2>Turning complex constraints into clear plans.</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-aside">“Connect the plan, the people and the process — then make execution work.”</div>
+          <div class="about-copy">
+            <p>I work across supply chain planning, network planning and operational improvement, translating demand, capacity, material and supplier constraints into executable plans.</p>
+            <p>My experience spans lubricant and grease manufacturing, renewable energy, electrical connectivity and industrial drives. I have led and supported initiatives in planning visibility, workflow standardisation, capacity expansion, localisation, inventory optimisation and process transformation.</p>
+            <p>I bring together structured problem-solving, cross-functional stakeholder management and analytical tools to improve planning effectiveness, service and operational execution.</p>
+            <div class="credential-row">
+              <span class="credential">MBA · Logistics &amp; Supply Chain</span>
+              <span class="credential">BE · Mechanical Engineering</span>
+              <span class="credential">Certified Supply Chain Professional</span>
+              <span class="credential">Lean Six Sigma Green Belt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills-section" id="capabilities">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">What I do</div>
+          <h2>Planning expertise, backed by delivery.</h2>
+          <p>Core capabilities drawn from my work across manufacturing, regional supply networks and process improvement.</p>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card"><div class="skill-icon">↗</div><h3>E2E Planning &amp; S&amp;OP</h3><p>Supply and network planning, demand forecasting, S&amp;OP / SIOP, demand-supply balancing and finite production sequencing.</p></article>
+          <article class="skill-card"><div class="skill-icon">◈</div><h3>Inventory Optimisation</h3><p>Safety stock, min-max, reorder points, DDMRP buffers, Kanban, working capital and backorder management.</p></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3>Supplier Development</h3><p>Supplier performance reviews, readiness and qualification, OTIF and lead-time tracking, and delivery bottleneck resolution.</p></article>
+          <article class="skill-card"><div class="skill-icon">◎</div><h3>Project Management</h3><p>End-to-end project delivery across localisation, capacity expansion, model standardisation and footprint initiatives.</p></article>
+          <article class="skill-card"><div class="skill-icon">≋</div><h3>Process Transformation</h3><p>Process mapping, SIPOC, workflow standardisation, root-cause analysis and change enablement.</p></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3>Analytics &amp; Governance</h3><p>Planning dashboards, master-data governance, capacity and constraint planning, MRP and performance visibility.</p></article>
+        </div>
+        <div class="tools">
+          <div class="tools-label">Tools &amp; systems</div>
+          <div class="chips">
+            <span class="chip">SAP PP / SD / MM</span><span class="chip">O8 (DDMRP)</span><span class="chip">EMAPSS · Blue Yonder</span><span class="chip">Power BI</span><span class="chip">SQL</span><span class="chip">Advanced Excel / VBA</span><span class="chip">Microsoft Project</span><span class="chip">Microsoft Visio</span><span class="chip">Microsoft Office</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Career journey</div>
+          <h2>Experience across the supply chain.</h2>
+          <p>Progressive roles spanning production planning, network planning, supplier development and order management.</p>
+        </div>
+        <div class="timeline">
+          <article class="job">
+            <div class="job-date">May 2026 – Present</div>
+            <div class="job-content"><h3>Market Back Supply Coordinator – Advanced Production Planner</h3><div class="job-company">ExxonMobil · Bengaluru, India</div><ul>
+              <li>Lead finite production planning and daily shop-floor sequencing across blending and filling operations, balancing tank capacity, line constraints, changeovers and customer priorities.</li>
+              <li>Oversee tank planning, finished-goods inventory, NPI readiness and legacy-product phase-outs.</li>
+              <li>Drive cross-functional improvements and ERP planning master-data governance.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Mar 2025 – May 2026</div>
+            <div class="job-content"><h3>Senior Supply Chain Specialist – Supply &amp; Network Planning</h3><div class="job-company">Shell · Chennai, India</div><ul>
+              <li>Led EMEA grease production and supply planning across manufacturing sites in Belgium and Turkey.</li>
+              <li>Delivered planning visibility and BI dashboard work integrating SAP, O8 and Power BI; led planning workflow standardisation and colleague training.</li>
+              <li>Supported DDMRP buffer configuration and Kinaxis Maestro implementation activities.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Sep 2022 – Mar 2025</div>
+            <div class="job-content"><h3>Strategic Planner – E2E Planning, Projects &amp; Supplier Development</h3><div class="job-company">Vestas · Chennai, India</div><ul>
+              <li>Owned EMEA end-to-end supply chain planning, including forecasting, production, inventory and monthly S&amp;OP / SIOP cycles.</li>
+              <li>Led strategic projects in capacity planning, inventory optimisation, localisation, model standardisation and process transformation.</li>
+              <li>Managed supplier development and performance, including supplier reviews, readiness, OTIF and lead-time KPIs.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Apr 2021 – Sep 2022</div>
+            <div class="job-content"><h3>Senior Process Associate – SCM &amp; Order Management</h3><div class="job-company">TE Connectivity · Bengaluru, India</div><ul>
+              <li>Led delivery-note workflow transformation using SIPOC, current-state analysis and SAP process updates.</li>
+              <li>Managed end-to-end order-to-delivery transactions and supported forecasting, inventory optimisation and production coordination.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Apr 2019 – Dec 2020</div>
+            <div class="job-content"><h3>Executive – SCM Planning</h3><div class="job-company">Siemens (Flender Drives) · Chennai, India</div><ul>
+              <li>Managed customer and production orders in SAP, including purchase-order validation, pricing and delivery controls.</li>
+              <li>Coordinated cross-functional order recovery and analysed lead times across design, procurement, production, assembly and testing.</li>
+            </ul></div>
+          </article>
+          <article class="job">
+            <div class="job-date">Nov 2017 – Apr 2019</div>
+            <div class="job-content"><h3>Junior Engineer – Production Planning &amp; Control</h3><div class="job-company">Sankar Sealing Systems · Chennai, India</div><ul>
+              <li>Developed machine, material and manpower schedules and coordinated material availability for production.</li>
+              <li>Supported stock audits, dispatch and billing coordination, and continuous-improvement initiatives.</li>
+            </ul></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="work-section" id="work">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Selected work</div>
+          <h2>Three examples of turning plans into progress.</h2>
+          <p>Project summaries are anonymised and intentionally omit company/client references and confidential performance figures.</p>
+        </div>
+        <div class="work-grid">
+          <article class="work-card"><div class="work-index">01</div><h3>Planning visibility &amp; decision support</h3><p>Connected ERP, replenishment-planning and business-intelligence data into unified views of supply gaps, open demand, backorders and capacity risks to support faster planning decisions.</p><span class="work-tag">Data integration · Power BI</span></article>
+          <article class="work-card"><div class="work-index">02</div><h3>Regional supplier &amp; repair localisation</h3><p>Supported a regional repair-loop localisation initiative through business-case analysis, local supplier identification and supplier development to improve responsiveness and reduce lead-time exposure.</p><span class="work-tag">Localisation · Supplier development</span></article>
+          <article class="work-card"><div class="work-index">03</div><h3>Order workflow transformation</h3><p>Redesigned a delivery-document workflow using SIPOC, current-state mapping and SAP process updates, with clearer process controls and more consistent hand-offs.</p><span class="work-tag">Process mapping · SAP · SIPOC</span></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="contact-card">
+          <div><div class="eyebrow">Let’s connect</div><h2>Have a planning challenge?</h2><p>For opportunities and conversations around supply chain planning, transformation and project delivery.</p></div>
+          <div class="contact-links">
+            <a class="button" href="mailto:jijojnair@gmail.com">Get in touch ↗</a>
+            <a href="mailto:jijojnair@gmail.com">jijojnair@gmail.com</a>
+            <a href="https://www.linkedin.com/in/jijo-jithesh-54a283127/" target="_blank" rel="noopener">LinkedIn profile ↗</a>
+            <span>[Add preferred phone / contact method]</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year">2026</span> Jijo Jithesh. All rights reserved.</span><span>Built around planning, people and progress.</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
